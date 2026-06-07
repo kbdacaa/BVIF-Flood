@@ -1,0 +1,140 @@
+# Exploration Tree — BVIF-Flood
+# Research DAG: nested tree with cross-edges (also_depends_on) forming a DAG.
+# Node types: question | experiment | dead_end | decision | pivot
+
+tree:
+  - id: N01
+    type: question
+    support_level: explicit
+    source_refs: ["paper_draft.md §1.2", "writing_rationale_matrix.md U1"]
+    title: "Can the f+g+n decomposition from EBVIF be physically reinterpreted for flood depth estimation?"
+    description: "The EBVIF framework decomposes HR-HSI into principal component (f) + sparse residual (g) + noise (n) for hyperspectral pansharpening. Does this decomposition have a meaningful physical interpretation when applied to flood depth estimation from UAV multi-modal data?"
+    children:
+
+      - id: N02
+        type: experiment
+        support_level: explicit
+        source_refs: ["paper_draft.md §2.2", "writing_rationale_matrix.md U2"]
+        title: "Analyze physical sparsity of floodwater in 9 Typhoon UAV scenes"
+        result: "Flood coverage ratio ρ ranges from 6% (road corridor) to 25% (reservoir). Confirmed that flooded pixels occupy < 25% of all scenes, validating the sparse residual assumption."
+        evidence: ["C01", "paper_draft.md Table in §3.3"]
+        children:
+
+          - id: N03
+            type: decision
+            support_level: inferred
+            title: "Adopt f+g+n decomposition with physical interpretation: f=terrain trend, g=sparse flood depth, n=observation noise"
+            choice: "Use the EBVIF decomposition but reinterpret each component with flood-specific physical meaning"
+            alternatives:
+              - "Design a completely new decomposition from scratch (rejected: loses connection to EBVIF theoretical framework)"
+              - "Use a pure regression CNN without decomposition (rejected: no uncertainty quantification, no physical interpretability)"
+            evidence: "The physical reinterpretation provides stronger justification than the original hyperspectral context because floodwater is inherently sparse."
+            children:
+
+              - id: N04
+                type: experiment
+                support_level: explicit
+                source_refs: ["paper_draft.md §4.4", "E01 in experiments.md"]
+                title: "Ablation: f only vs. f+g vs. f+g+n configurations"
+                result: "Each added component improves PSNR. f→f+g +2.0 dB (sparsity), f+g→f+g+n +0.8 dB (noise modeling)."
+                evidence: ["C01", "C02"]
+                children:
+
+                  - id: N05
+                    type: decision
+                    support_level: inferred
+                    title: "Include all three components (f, g, n) as essential architecture elements"
+                    choice: "Keep f+g+n decomposition as the core framework; each component contributes measurably"
+                    alternatives:
+                      - "Remove noise model to simplify (rejected: -0.8 dB PSNR)"
+                      - "Add additional component for building occlusion (deferred: future work)"
+                    evidence: "Ablation study E01 results"
+
+      - id: N06
+        type: dead_end
+        support_level: inferred
+        title: "Attempted direct transfer of EBVIF without hydraulic constraints"
+        hypothesis: "The original EBVIF PSF/SRF degradation operators would work adequately for flood depth if retrained on UAV data."
+        failure_mode: "PSF/SRF operators produce physically implausible results: negative flood depths in ~3% of pixels, disconnected water patches, depth > 3m in flat terrain. The abstract degradation model fails to capture the physics of water flow."
+        lesson: "Domain-specific physical constraints (non-negativity, connectivity, max gradient) are not optional — they are essential for physically plausible flood depth estimation. The EBVIF degradation model must be replaced, not retrained."
+
+  - id: N07
+    type: question
+    support_level: explicit
+    source_refs: ["paper_draft.md §1.2", "writing_rationale_matrix.md U4"]
+    title: "Does the equivariant imaging prior improve flood depth estimation?"
+    description: "The EI prior enforces consistency under geometric transformations. Does this self-supervised regularization improve accuracy and uncertainty calibration for flood scenes?"
+    children:
+
+      - id: N08
+        type: experiment
+        support_level: explicit
+        source_refs: ["paper_draft.md §4.4", "E01 in experiments.md"]
+        title: "Ablation: f+g+n vs. f+g+n+EI"
+        result: "EI prior adds +1.2 dB PSNR. Most improvement occurs at water-land boundaries and in scenes with clear geometric structures (roads, buildings)."
+        evidence: ["C03"]
+        children:
+
+          - id: N09
+            type: decision
+            support_level: inferred
+            title: "Keep EI prior with single random transformation per batch"
+            choice: "Use 1 random transformation G per batch (from 1024 possible)"
+            alternatives:
+              - "4 transformations per batch (rejected: +0.1 dB PSNR gain for 4× computational cost)"
+              - "Exhaustive enumeration (rejected: 1024× slower, impossible for training)"
+              - "Remove EI prior entirely (rejected: -1.2 dB PSNR)"
+            evidence: "H04 in heuristics.md; computational budget constraint"
+
+  - id: N10
+    type: question
+    support_level: explicit
+    source_refs: ["paper_draft.md §2.4", "writing_rationale_matrix.md U5"]
+    title: "Can hydraulic constraints replace abstract PSF/SRF degradation?"
+    description: "Instead of learning abstract degradation operators, can we impose physically meaningful hydraulic constraints (non-negativity, connectivity, max gradient)?"
+    children:
+
+      - id: N11
+        type: experiment
+        support_level: explicit
+        source_refs: ["E05 in experiments.md"]
+        title: "Compare full model vs. model without hydraulic constraints on physical consistency metrics"
+        result: "Hydraulic constraints reduce non-negativity violations from ~3% to < 0.1% and improve connectivity score by ~15%. PSNR gain +0.5 dB."
+        evidence: ["C06"]
+        children:
+
+          - id: N12
+            type: decision
+            support_level: inferred
+            title: "Implement hydraulic constraints as soft penalty terms in loss function"
+            choice: "Soft constraints via penalty terms (differentiable, enables gradient-based training)"
+            alternatives:
+              - "Hard constraints via projected gradient descent (rejected: non-differentiable, training instability)"
+              - "Post-processing correction only (rejected: does not guide training, suboptimal)"
+            evidence: "H05 in heuristics.md; soft penalty approach achieves near-zero violation rate without training instability"
+
+  - id: N13
+    type: experiment
+    support_level: explicit
+    source_refs: ["E02 in experiments.md", "paper_draft.md §4.3"]
+    title: "Benchmark BVIF-Flood against 5 baseline methods on 9-scene dataset"
+    result: "BVIF-Flood achieves best PSNR, SSIM, RMSE on all 9 test folds. UQ metrics (CRPS, PICP) superior to BCNN baseline."
+    evidence: ["C04", "C05"]
+    also_depends_on: [N05, N08, N11]
+
+  - id: N14
+    type: pivot
+    support_level: explicit
+    source_refs: ["writing_rationale_matrix.md '为什么这个框架'"]
+    title: "Pivot from 'apply EBVIF to flood data' to 'reinterpret EBVIF with physical meaning'"
+    from: "Method A applied to problem B (transfer learning paradigm)"
+    to: "Physical reinterpretation of the f+g+n decomposition for a domain where it is more justified than the original"
+    trigger: "Observation that flood coverage ratio ρ = 5-25% makes the sparse residual assumption a physical fact rather than a statistical convenience"
+    children:
+      - id: N02  # links back to the physical sparsity experiment
+        type: experiment
+        support_level: explicit
+        source_refs: ["paper_draft.md §1.2"]
+        title: "Validate the stronger physical justification claim through scene statistics"
+        result: "Confirmed: urban flood scenes have ρ ≤ 25%, water only in depressions, g(x,y)=0 for >75% of pixels. Physical sparsity is a fact, not an assumption."
+        evidence: ["C01"]

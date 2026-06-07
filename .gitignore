@@ -1,0 +1,27 @@
+# Experimental outputs (large, regeneratable)
+exp/
+*.pth
+*.pt
+
+# Synthetic targets
+targets/
+targets_synthetic/
+
+# Temporary files
+*.tmp
+*.log
+*.err
+__pycache__/
+*.pyc
+
+# Old Word drafts
+BVIF_Flood_Manuscript_RSE.docx
+BVIF_Flood_Manuscript_RSE_Polished.docx
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store

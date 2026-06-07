@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="726.4pt" height="258.471719pt" viewBox="0 0 726.4 258.471719" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-06-07T10:35:46.443531</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.7, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 258.471719 
+L 726.4 258.471719 
+L 726.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 33.184577 92.680519 
+L 124.130597 92.680519 
+Q 128.028284 92.680519 128.028284 89.207719 
+L 128.028284 47.534119 
+Q 128.028284 44.061319 124.130597 44.061319 
+L 33.184577 44.061319 
+Q 29.286891 44.061319 29.286891 47.534119 
+L 29.286891 89.207719 
+Q 29.286891 92.680519 33.184577 92.680519 
+z
+" clip-path="url(#pf2f7d3726f)" style="fill: #2b7bba; opacity: 0.85; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 150.115175 92.680519 
+L 241.061195 92.680519 
+Q 244.958881 92.680519 244.958881 89.207719 
+L 244.958881 47.534119 
+Q 244.958881 44.061319 241.061195 44.061319 
+L 150.115175 44.061319 
+Q 146.217488 44.061319 146.217488 47.534119 
+L 146.217488 89.207719 
+Q 146.217488 92.680519 150.115175 92.680519 
+z
+" clip-path="url(#pf2f7d3726f)" style="fill: #3fa796; opacity: 0.85; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 33.184577 150.560519 
+L 124.130597 150.560519 
+Q 128.028284 150.560519 128.028284 147.087719 
+L 128.028284 105.414119 
+Q 128.028284 101.941319 124.130597 101.941319 
+L 33.184577 101.941319 
+Q 29.286891 101.941319 29.286891 105.414119 
+L 29.286891 147.087719 
+Q 29.286891 150.560519 33.184577 150.560519 
+z
+" clip-path="url(#pf2f7d3726f)" style="fill: #8b5cf6; opacity: 0.85; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 150.115175 150.560519 
+L 241.061195 150.560519 
+Q 244.958881 150.560519 244.958881 147.087719 
+L 244.958881 105.414119 
+Q 244.958881 101.941319 241.061195 101.941319 
+L 150.115175 101.941319 
+Q 146.217488 101.941319 146.217488 105.414119 
+L 146.217488 147.087719 
+Q 146.217488 150.560519 150.115175 150.560519 
+z
+" clip-path="url(#pf2f7d3726f)" style="fill: #e87d3e; opacity: 0.85; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(70.492197 66.488466)">DOM</text>
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(59.01165 73.882434)">2.6 cm RGB</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(177.115841 66.488466)">DSM / DEM</text>
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(169.521388 73.882434)">50 cm elevation</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(62.129931 124.317278)">LiDAR PC</text>
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(59.302587 131.813622)">&gt;100 pts/m²</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(174.971544 124.271341)">Coarse DEM</text>
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(166.416778 131.767684)">SRTM 30 m (sim.)</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 272.839648 135.511719 
+Q 268.343781 135.511719 266.083982 135.511719 
+" style="fill: none; stroke: #2c3e50; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 269.283982 137.111719 
+L 266.083982 135.511719 
+L 269.283982 133.911719 
+" style="fill: none; stroke: #2c3e50; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="7.2" y="13.751719" transform="rotate(-0 7.2 13.751719)">a  Multi-modal input</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_7">
+    <path d="M 328.553897 56.794919 
+L 397.846103 56.794919 
+Q 399.578408 56.794919 399.578408 54.479719 
+L 399.578408 31.327719 
+Q 399.578408 29.012519 397.846103 29.012519 
+L 328.553897 29.012519 
+Q 326.821592 29.012519 326.821592 31.327719 
+L 326.821592 54.479719 
+Q 326.821592 56.794919 328.553897 56.794919 
+z
+" clip-path="url(#p032d6b0871)" style="fill: #95a5a6; opacity: 0.5; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 293.907794 127.408519 
+L 333.750812 127.408519 
+Q 336.34927 127.408519 336.34927 123.935719 
+L 336.34927 66.055719 
+Q 336.34927 62.582919 333.750812 62.582919 
+L 293.907794 62.582919 
+Q 291.309336 62.582919 291.309336 66.055719 
+L 291.309336 123.935719 
+Q 291.309336 127.408519 293.907794 127.408519 
+z
+" clip-path="url(#p032d6b0871)" style="fill: #d4a574; opacity: 0.9; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 343.278491 127.408519 
+L 383.121509 127.408519 
+Q 385.719967 127.408519 385.719967 123.935719 
+L 385.719967 66.055719 
+Q 385.719967 62.582919 383.121509 62.582919 
+L 343.278491 62.582919 
+Q 340.680033 62.582919 340.680033 66.055719 
+L 340.680033 123.935719 
+Q 340.680033 127.408519 343.278491 127.408519 
+z
+" clip-path="url(#p032d6b0871)" style="fill: #2166ac; opacity: 0.9; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 392.649187 127.408519 
+L 432.492206 127.408519 
+Q 435.090664 127.408519 435.090664 123.935719 
+L 435.090664 66.055719 
+Q 435.090664 62.582919 432.492206 62.582919 
+L 392.649187 62.582919 
+Q 390.05073 62.582919 390.05073 66.055719 
+L 390.05073 123.935719 
+Q 390.05073 127.408519 392.649187 127.408519 
+z
+" clip-path="url(#p032d6b0871)" style="fill: #d64b4b; opacity: 0.7; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="363.2" y="44.71825" transform="rotate(-0 363.2 44.71825)">BVIF-Flood</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 6.5px; font-family: 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(312.747155 89.724625)">f</text>
+    <text style="font-weight: 700; font-size: 6.5px; font-family: 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(294.024108 96.590453)">Terrain trend</text>
+    <text style="font-weight: 700; font-size: 6.5px; font-family: 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(288.556491 103.551344)">(smooth, global)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 6.5px; font-family: 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(361.214961 89.639313)">g</text>
+    <text style="font-weight: 700; font-size: 6.5px; font-family: 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(340.991328 96.590453)">Flood residual</text>
+    <text style="font-weight: 700; font-size: 6.5px; font-family: 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(341.345273 103.551344)">(sparse, local)</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 6.5px; font-family: 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(410.585658 89.724625)">n</text>
+    <text style="font-weight: 700; font-size: 6.5px; font-family: 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(395.957103 96.590453)">Obs. noise</text>
+    <text style="font-weight: 700; font-size: 6.5px; font-family: 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(385.660697 103.551344)">(heteroscedastic)</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #2c3e50" x="337.215423" y="80.742344" transform="rotate(-0 337.215423 80.742344)">+</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #2c3e50" x="383.987662" y="80.742344" transform="rotate(-0 383.987662 80.742344)">+</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 363.2 130.569309 
+Q 363.2 137.830392 363.2 142.855407 
+" style="fill: none; stroke: #2c3e50; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 364.8 139.655407 
+L 363.2 142.855407 
+L 361.6 139.655407 
+" style="fill: none; stroke: #2c3e50; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #2c3e50" x="363.2" y="158.289144" transform="rotate(-0 363.2 158.289144)">d_fl = f + g</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="276.584743" y="13.751719" transform="rotate(-0 276.584743 13.751719)">b  Decomposition</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_12">
+    <path d="M 485.338805 127.408519 
+L 576.284825 127.408519 
+Q 580.182512 127.408519 580.182512 123.935719 
+L 580.182512 42.903719 
+Q 580.182512 39.430919 576.284825 39.430919 
+L 485.338805 39.430919 
+Q 481.441119 39.430919 481.441119 42.903719 
+L 481.441119 123.935719 
+Q 481.441119 127.408519 485.338805 127.408519 
+z
+" clip-path="url(#pf81ecb2f25)" style="fill: #2b7bba; opacity: 0.85; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 602.269403 127.408519 
+L 693.215423 127.408519 
+Q 697.113109 127.408519 697.113109 123.935719 
+L 697.113109 42.903719 
+Q 697.113109 39.430919 693.215423 39.430919 
+L 602.269403 39.430919 
+Q 598.371716 39.430919 598.371716 42.903719 
+L 598.371716 123.935719 
+Q 598.371716 127.408519 602.269403 127.408519 
+z
+" clip-path="url(#pf81ecb2f25)" style="fill: #e87d3e; opacity: 0.85; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 543.804104 220.016519 
+L 634.750124 220.016519 
+Q 638.647811 220.016519 638.647811 216.543719 
+L 638.647811 158.663719 
+Q 638.647811 155.190919 634.750124 155.190919 
+L 543.804104 155.190919 
+Q 539.906417 155.190919 539.906417 158.663719 
+L 539.906417 216.543719 
+Q 539.906417 220.016519 543.804104 220.016519 
+z
+" clip-path="url(#pf81ecb2f25)" style="fill: #5cb85c; opacity: 0.85; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(510.791268 81.440141)">Flood depth</text>
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(510.388768 88.936484)">map (10 cm)</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(632.958741 81.491328)">Per-pixel</text>
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(628.878506 88.885297)">uncertainty</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(575.07477 181.932406)">Physical</text>
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(569.048208 189.41825)">consistency</text>
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(576.825864 196.904094)">metrics</text>
+   </g>
+   <g id="text_17">
+    <g id="patch_15">
+     <path d="M 638.565432 45.966531 
+L 669.911682 45.966531 
+Q 671.711682 45.966531 671.711682 44.166531 
+L 671.711682 25.899344 
+Q 671.711682 24.099344 669.911682 24.099344 
+L 638.565432 24.099344 
+Q 636.765432 24.099344 636.765432 25.899344 
+L 636.765432 44.166531 
+Q 636.765432 45.966531 638.565432 45.966531 
+z
+" style="fill: #ecf0f1; opacity: 0.8; stroke: #8b5cf6; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 6px; font-family: 'Arial', 'DejaVu Sans', sans-serif; fill: #8b5cf6" transform="translate(643.736213 30.123719)">EI prior:</text>
+    <text style="font-size: 6px; font-family: 'Arial', 'DejaVu Sans', sans-serif; fill: #8b5cf6" transform="translate(639.564807 36.557594)">rotation/flip</text>
+    <text style="font-size: 6px; font-family: 'Arial', 'DejaVu Sans', sans-serif; fill: #8b5cf6" transform="translate(638.565432 42.903719)">consistency</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="459.354228" y="13.751719" transform="rotate(-0 459.354228 13.751719)">c  Outputs</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf2f7d3726f">
+   <rect x="7.2" y="19.751719" width="259.845772" height="231.52"/>
+  </clipPath>
+  <clipPath id="p032d6b0871">
+   <rect x="276.584743" y="19.751719" width="173.230515" height="231.52"/>
+  </clipPath>
+  <clipPath id="pf81ecb2f25">
+   <rect x="459.354228" y="19.751719" width="259.845772" height="231.52"/>
+  </clipPath>
+ </defs>
+</svg>
